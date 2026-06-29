@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Usage Review"
+  short_description: "Review AI tool logs into action insights"
+  default_prompt: "Use $ai-usage-review to review my recent AI tool logs and recommend improvements."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorm Redteam"
+  short_description: "发散、收束并审查思路"
+  default_prompt: "使用 $brainstorm-redteam 帮我打开选项、寻找盲点，并收束成高质量判断。"

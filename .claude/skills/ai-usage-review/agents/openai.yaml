@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 使用复盘"
+  short_description: "分析 AI 工具使用日志并沉淀可执行改进建议"
+  default_prompt: "Use $ai-usage-review to review my recent AI tool logs and recommend improvements."
